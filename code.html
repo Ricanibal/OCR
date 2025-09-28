@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OCR-TTS Accesible</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#2563EB",
+            "background-light": "#FFFFFF",
+            "background-dark": "#121212",
+            "surface-light": "#F9FAFB",
+            "surface-dark": "#1F2937",
+            "text-light": "#111827",
+            "text-dark": "#F9FAFB",
+            "text-secondary-light": "#6B7280",
+            "text-secondary-dark": "#9CA3AF"
+          },
+          fontFamily: {
+            display: ["Inter", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="min-h-screen">
+<header class="p-4 flex justify-between items-center border-b border-gray-200 dark:border-gray-700">
+<h1 class="text-lg font-bold text-text-light dark:text-text-dark">OCR-TTS Accesible</h1>
+<button>
+<span class="material-symbols-outlined text-text-light dark:text-text-dark">
+          menu
+        </span>
+</button>
+</header>
+<main class="p-4 space-y-6">
+<section>
+<h2 class="text-2xl font-bold">OCR-TTS Accesible</h2>
+<p class="mt-2 text-text-secondary-light dark:text-text-secondary-dark">Convierte imágenes en texto y escúchalo al instante. Tu herramienta esencial para la accesibilidad digital.</p>
+</section>
+<section class="p-4 bg-surface-light dark:bg-surface-dark rounded-lg shadow">
+<h3 class="font-semibold mb-3 text-text-light dark:text-text-dark">Cargar Imagen</h3>
+<div class="space-y-3">
+<button class="w-full bg-primary text-white py-2 px-4 rounded-lg flex items-center justify-center space-x-2">
+<span class="material-symbols-outlined">upload</span>
+<span>Cargar imagen</span>
+</button>
+<button class="w-full bg-blue-100 dark:bg-blue-900/30 text-primary py-2 px-4 rounded-lg flex items-center justify-center space-x-2">
+<span class="material-symbols-outlined">photo_camera</span>
+<span>Activar cámara</span>
+</button>
+</div>
+</section>
+<section class="p-4 bg-surface-light dark:bg-surface-dark rounded-lg shadow">
+<h3 class="font-semibold mb-2 text-text-light dark:text-text-dark">Vista Previa</h3>
+<div class="aspect-video bg-gray-200 dark:bg-gray-700 rounded-lg flex items-center justify-center text-center">
+<p class="text-text-secondary-light dark:text-text-secondary-dark">No hay imagen cargada</p>
+</div>
+<div class="grid grid-cols-2 gap-3 mt-3">
+<button class="bg-gray-200 dark:bg-gray-700 text-text-light dark:text-text-dark py-2 px-4 rounded-lg flex items-center justify-center space-x-2">
+<span class="material-symbols-outlined">rotate_right</span>
+<span>Rotar</span>
+</button>
+<button class="bg-gray-200 dark:bg-gray-700 text-text-light dark:text-text-dark py-2 px-4 rounded-lg flex items-center justify-center space-x-2">
+<span class="material-symbols-outlined">crop</span>
+<span>Recortar</span>
+</button>
+</div>
+</section>
+<section class="p-4 bg-surface-light dark:bg-surface-dark rounded-lg shadow">
+<h3 class="font-semibold mb-3 text-text-light dark:text-text-dark">Progreso OCR</h3>
+<div class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg text-center">
+<div class="flex justify-center mb-2">
+<span class="material-symbols-outlined text-yellow-500 text-4xl">hourglass_empty</span>
+</div>
+<p class="font-semibold text-text-light dark:text-text-dark">Esperando imagen...</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Carga una imagen o usa el botón de prueba para comenzar el procesamiento OCR.</p>
+</div>
+</section>
+<button class="w-full bg-primary text-white py-3 px-4 rounded-lg font-semibold">
+        Probar OCR con imagen de ejemplo
+      </button>
+<section class="text-center py-6">
+<h2 class="text-2xl font-bold">Cómo Funciona</h2>
+<p class="mt-2 text-text-secondary-light dark:text-text-secondary-dark">Un proceso simple y accesible para todos.</p>
+</section>
+</main>
+<footer class="p-4 mt-6 border-t border-gray-200 dark:border-gray-700 text-center">
+<nav class="flex justify-center space-x-4 text-sm text-text-secondary-light dark:text-text-secondary-dark">
+<a class="hover:text-primary" href="#">Ir al Lector</a>
+<a class="hover:text-primary" href="#">Configuración</a>
+<a class="hover:text-primary" href="#">Ayuda</a>
+</nav>
+</footer>
+</div>
+
+</body></html>
